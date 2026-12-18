@@ -1,0 +1,85 @@
+/* Basic Page Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+}
+
+/* Main Container */
+.container {
+    border: 2px solid black;
+    margin: 20px 55px;
+    padding: 18px 15px;
+    min-height: 430px;
+}
+
+/* Header */
+header {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+/* Product Card */
+.product-card {
+    background-color: white;
+    width: 390px;
+    margin: 20px auto;
+    padding: 12px;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+/* Product Image */
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    background-color: #eee;
+}
+
+/* Product Heading */
+.product-card h3 {
+    margin-bottom: 5px;
+}
+
+/* Product Description */
+.product-card p {
+    color: gray;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* Price */
+.price {
+    margin: 12px 0;
+}
+
+.new-price {
+    color: #087443;
+    font-weight: bold;
+}
+
+.old-price {
+    color: gray;
+    text-decoration: line-through;
+    margin-left: 8px;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #0866c5;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+}
